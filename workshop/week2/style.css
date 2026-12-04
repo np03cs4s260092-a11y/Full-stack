@@ -1,0 +1,235 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #14141f;
+    color: #eeeeee;
+    font-family: Verdana, Geneva, sans-serif;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* ===== top part ===== */
+header {
+    background-color: black;
+    border-bottom: 4px solid gold;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    margin: 0;
+    color: gold;
+    font-size: 30px;
+    letter-spacing: 3px;
+}
+
+header p {
+    margin: 5px 0 0 0;
+    color: #bbbbbb;
+    font-style: italic;
+}
+
+/* ===== menu (flexbox) ===== */
+nav {
+    background-color: #5a189a;
+}
+
+nav ul {
+    margin: 0;
+    padding: 10px;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+nav a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    border: 1px solid white;
+    border-radius: 20px;
+    padding: 6px 14px;
+}
+
+nav a:hover {
+    background-color: gold;
+    color: black;
+}
+
+/* ===== main part and sidebar (grid) ===== */
+.wrapper {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+    padding: 12px;
+}
+
+main section {
+    background-color: #1f1f30;
+    border-left: 5px solid gold;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+aside {
+    background-color: #2a2a40;
+    border: 2px dashed #9d4edd;
+    padding: 15px;
+    align-self: start;
+}
+
+h2 {
+    margin-top: 0;
+    color: gold;
+}
+
+h3 {
+    color: #c77dff;
+}
+
+a {
+    color: #80ffdb;
+}
+
+/* ===== course boxes (grid) ===== */
+.course-area {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+}
+
+.course-box {
+    background-color: #2a2a40;
+    border-top: 4px solid #9d4edd;
+    padding: 12px;
+}
+
+.course-box:hover {
+    background-color: #33334d;
+    border-top-color: gold;
+}
+
+/* ===== level label and total ===== */
+.info {
+    font-size: 13px;
+    color: #bbbbbb;
+}
+
+.level {
+    background-color: gold;
+    color: black;
+    padding: 2px 8px;
+    border-radius: 10px;
+}
+
+.total {
+    color: gold;
+    font-weight: bold;
+}
+
+/* ===== video, audio, picture ===== */
+video, audio {
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+figcaption {
+    font-size: 13px;
+    color: #aaaaaa;
+    font-style: italic;
+}
+
+/* ===== study plan table ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: #5a189a;
+    color: white;
+    text-align: left;
+    padding: 8px;
+}
+
+td {
+    padding: 8px;
+    border-bottom: 1px solid #444444;
+}
+
+tr:hover td {
+    background-color: #2a2a40;
+}
+
+/* ===== bottom part (grid) ===== */
+footer {
+    background-color: black;
+    border-top: 4px solid gold;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    padding: 20px;
+}
+
+footer h3 {
+    margin-top: 0;
+    color: gold;
+}
+
+.foot-copy {
+    text-align: center;
+    color: #999999;
+}
+
+/* ===== tablet, 768px and up ===== */
+@media (min-width: 768px) {
+
+    header h1 {
+        font-size: 40px;
+    }
+
+    nav ul {
+        flex-direction: row;
+        gap: 15px;
+    }
+
+    .wrapper {
+        grid-template-columns: 3fr 1fr;
+    }
+
+    .course-area {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    footer {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .foot-copy {
+        grid-column: 1 / 4;
+    }
+}
+
+/* ===== laptop / desktop, 1200px and up ===== */
+@media (min-width: 1200px) {
+
+    .wrapper {
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    .course-area {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
